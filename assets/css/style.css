@@ -450,6 +450,67 @@ p:last-child { margin-bottom: 0; }
   margin-top: 6px;
 }
 
+/* ---------------------------------------------------------------- continuous run */
+.run-project { margin-bottom: clamp(26px, 3.6vw, 50px); }
+.run-head {
+  display: grid;
+  grid-template-columns: 3.2rem 1fr;
+  gap: 2px clamp(10px, 1.6vw, 20px);
+  align-items: baseline;
+  border-top: 1px solid var(--line);
+  padding-top: clamp(18px, 2.4vw, 30px);
+  margin-bottom: clamp(14px, 2vw, 24px);
+}
+.run-project:first-of-type .run-head { border-top: 0; padding-top: 0; }
+.run-num {
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+  margin: 0;
+}
+.run-title { font-size: clamp(1.5rem, 2.6vw, 2.1rem); line-height: 1.05; }
+.run-desc {
+  grid-column: 2;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 8px 0 0;
+  max-width: 62ch;
+}
+
+.plate.sheet { gap: 0; }
+.plate.sheet .sheet-label { margin-bottom: 9px; }
+
+.plate figcaption.band {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(12px, 2vw, 28px);
+  background: var(--green);
+  color: var(--paper);
+  border: 0;
+  margin: 0;
+  padding: clamp(10px, 1.6vw, 22px) clamp(14px, 2.9vw, 38px);
+  min-height: clamp(44px, 5.2vw, 74px);
+  font-family: var(--sans);
+  font-size: 1rem;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.band-proj {
+  font-family: var(--serif);
+  font-size: clamp(1.05rem, 1.55vw, 1.4rem);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+.band-cap {
+  font-size: clamp(0.62rem, 0.78vw, 0.8rem);
+  line-height: 1.35;
+  text-align: right;
+  color: rgba(232, 233, 230, 0.88);
+}
+
 /* ---------------------------------------------------------------- drawings index */
 .drawings-band {
   display: grid;
@@ -570,6 +631,10 @@ p:last-child { margin-bottom: 0; }
   .site-foot { grid-template-columns: 1fr; gap: 18px; }
 
   .contents-cols { grid-template-columns: 1fr; gap: 0; }
+  .run-head { grid-template-columns: 1fr; }
+  .run-desc { grid-column: 1; }
+  .plate figcaption.band { flex-wrap: wrap; }
+  .band-cap { text-align: left; }
   .drawings-band { grid-template-columns: 1fr; }
   .drawings-band-note { justify-self: start; text-align: left; max-width: 46ch; }
 }
