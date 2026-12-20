@@ -1,0 +1,110 @@
+[
+ {
+  "n": "01",
+  "slug": "ora-silversands",
+  "name": "ORA Silversands",
+  "cover": "p004_002.jpg"
+ },
+ {
+  "n": "02",
+  "slug": "ora-zed-east",
+  "name": "ORA Zed East",
+  "cover": "p009_007.jpg"
+ },
+ {
+  "n": "03",
+  "slug": "ora-solana-west",
+  "name": "ORA Solana West",
+  "cover": "p031_030.jpg"
+ },
+ {
+  "n": "04",
+  "slug": "ora-solana-east",
+  "name": "ORA Solana East",
+  "cover": "p053_052.jpg"
+ },
+ {
+  "n": "05",
+  "slug": "somabay",
+  "name": "Somabay",
+  "cover": "p072_075.jpg"
+ },
+ {
+  "n": "06",
+  "slug": "hayat-mountain-view",
+  "name": "Hayat, Mountain View",
+  "cover": "p082_086.jpg"
+ },
+ {
+  "n": "07",
+  "slug": "al-sulaimania",
+  "name": "Al-Sulaimania",
+  "cover": "p088_096.jpg"
+ },
+ {
+  "n": "08",
+  "slug": "social-sports-club",
+  "name": "Social Sports Club",
+  "cover": "p089_101.jpg"
+ },
+ {
+  "n": "09",
+  "slug": "rivage-tower",
+  "name": "Rivage Tower",
+  "cover": "p090_106.jpg"
+ },
+ {
+  "n": "10",
+  "slug": "mid-tower",
+  "name": "Mid Tower, New Capital",
+  "cover": "p091_111.jpg"
+ },
+ {
+  "n": "11",
+  "slug": "heliopolis-club",
+  "name": "Heliopolis Club",
+  "cover": "p092_116.jpg"
+ },
+ {
+  "n": "12",
+  "slug": "joud-compound",
+  "name": "Joud Residential Compound",
+  "cover": "p093_121.jpg"
+ },
+ {
+  "n": "13",
+  "slug": "al-thawra-elkhadra",
+  "name": "Al Thawra Elkhadra",
+  "cover": "p094_126.jpg"
+ },
+ {
+  "n": "14",
+  "slug": "offok-2",
+  "name": "Offok 2, New Sphinx",
+  "cover": "p095_131.jpg"
+ },
+ {
+  "n": "15",
+  "slug": "new-polaris",
+  "name": "New Polaris",
+  "cover": "p096_138.jpg"
+ },
+ {
+  "n": "16",
+  "slug": "riyadh-gardens",
+  "name": "Riyadh Gardens",
+  "cover": null
+ },
+ {
+  "n": "17",
+  "slug": "abu-simbel",
+  "name": "Abu Simbel",
+  "cover": "p098_150.jpg"
+ },
+ {
+  "n": "18",
+  "slug": "residential-villa",
+  "name": "Residential Villa",
+  "cover": "p099_155.jpg"
+ }
+]
