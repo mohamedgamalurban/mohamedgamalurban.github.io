@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Gamal — Hero A</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .ha { position: relative; overflow: hidden; min-height: min(88vh, 820px); display: flex; flex-direction: column; justify-content: flex-end; }
+  .ha__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 74%; z-index: 0; }
+  .ha__veil { position: absolute; inset: 0; z-index: 1; pointer-events: none;
+    background:
+      linear-gradient(to top, rgba(14,16,11,.86) 0%, rgba(14,16,11,.55) 22%, rgba(14,16,11,.12) 46%, rgba(14,16,11,0) 66%),
+      linear-gradient(to right, rgba(14,16,11,.42) 0%, rgba(14,16,11,.10) 34%, rgba(14,16,11,0) 55%); }
+  .ha__copy { position: relative; z-index: 2; max-width: var(--maxw); margin: 0 auto; width: 100%; padding: var(--s7) var(--margin) var(--s8); display: flex; flex-direction: column; justify-content: flex-end; gap: var(--s6); flex: 1; }
+  .ha__head { display: block; }
+  .ha__eyebrow { display: block; font-family: var(--mono); font-size: 11px; line-height: 16px; letter-spacing: .18em; text-transform: uppercase; color: rgba(251,251,246,.72); margin-bottom: var(--s4); }
+  .ha__name { font-family: var(--display); font-weight: 400; font-size: clamp(38px, 4.6vw, 72px); line-height: .92; letter-spacing: .005em; text-transform: uppercase; color: #fbfbf6; margin: 0; }
+  .ha__name span { display: block; }
+  .ha__line { margin: var(--s4) 0 0; font-family: var(--mono); font-size: 15px; line-height: 26px; max-width: 42ch; color: rgba(251,251,246,.82); }
+  .ha__cta { display: flex; align-items: center; gap: var(--s5); flex-wrap: wrap; }
+  .ha .arrowlink { color: #fbfbf6; }
+  .ha .arrowlink::before { background: var(--lime); }
+  .ha .arrowlink span { border-bottom-color: rgba(251,251,246,.35); }
+  .ha .arrowlink:hover span { border-bottom-color: var(--lime); }
+  @media (max-width: 900px) {
+    .ha { min-height: 86vh; }
+    .ha__img { object-position: 50% 44%; }
+    .ha__veil { background: linear-gradient(to bottom, rgba(14,16,11,.55) 0%, rgba(14,16,11,.12) 26%, rgba(14,16,11,0) 44%), linear-gradient(to top, rgba(14,16,11,.88) 0%, rgba(14,16,11,.45) 18%, rgba(14,16,11,0) 40%); }
+    .ha__copy { padding: var(--s5) var(--s5) var(--s6); justify-content: space-between; gap: var(--s6); }
+    .ha__name { font-size: clamp(34px, 10vw, 46px); }
+    .ha__line { display: none; }
+    .ha__cta { margin-top: var(--s5); gap: var(--s4); }
+  }
+</style>
+</head>
+<body>
+<div class="shell"><header class="bar">
+  <div class="bar__id"><span class="bar__name">Mohamed Gamal</span><span class="bar__sub">Urban + Landscape Design</span></div>
+  <nav class="bar__nav"><a href="#">Work</a><a href="#">About</a><a href="#">Drawings</a><a href="#">Contact</a></nav>
+</header></div>
+
+<section class="ha">
+  <img class="ha__img" src="img/hero-a.jpg" alt="Mohamed Gamal on site">
+  <div class="ha__veil"></div>
+  <div class="ha__copy">
+    <div class="ha__head">
+      <span class="ha__eyebrow">Urban + Landscape Design</span>
+      <h1 class="ha__name"><span>Mohamed</span><span>Gamal</span></h1>
+      <p class="ha__line">Master plans, urban design and detailed landscape packages, from concept to tender, for developers in Egypt and Saudi Arabia.</p>
+    </div>
+    <div class="ha__cta">
+      <span class="pill">Open for select work — 2027</span>
+      <a class="arrowlink" href="#"><span>See selected work</span></a>
+    </div>
+  </div>
+</section>
+</body>
+</html>
