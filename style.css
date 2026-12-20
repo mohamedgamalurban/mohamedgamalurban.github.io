@@ -160,8 +160,8 @@ a { color: inherit; text-decoration: none; }
 /* ---------- contact ---------- */
 .contact { display: grid; grid-template-columns: minmax(0,0.92fr) minmax(0,1.08fr); column-gap: var(--s7); align-items: end; }
 .contact__note { margin: var(--s5) 0 0; font-family: var(--mono); font-size: 14px; line-height: 24px; color: var(--soft); max-width: 32ch; }
-.contact__mail { font-family: var(--display); font-size: clamp(32px, 3.5vw, 56px); line-height: 0.94; letter-spacing: -0.01em;
-  display: flex; flex-direction: column; align-items: flex-start; }
+.contact__mail { font-family: var(--display); font-size: clamp(28px, 3.5vw, 54px); line-height: 1; letter-spacing: -0.01em; white-space: nowrap;
+  display: flex; flex-direction: row; align-items: baseline; }
 .contact__mail span { display: inline-block; padding-bottom: 8px; box-shadow: inset 0 -0.12em 0 0 var(--lime); transition: box-shadow .3s ease; }
 .contact__mail:hover span { box-shadow: inset 0 -0.5em 0 0 var(--lime); }
 .contact__rows { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: var(--gutter); margin-top: var(--s6); padding-top: var(--s5); border-top: 1px solid var(--rule); }
@@ -234,6 +234,7 @@ a { color: inherit; text-decoration: none; }
   .ha__veil { background: linear-gradient(to right, rgba(14,16,11,.70) 0%, rgba(14,16,11,.46) 32%, rgba(14,16,11,.14) 60%, rgba(14,16,11,0) 82%), linear-gradient(to bottom, rgba(14,16,11,.30) 0%, rgba(14,16,11,.08) 20%, rgba(14,16,11,0) 38%); }
   .pill, .arrowlink { margin-top: var(--s5); }
   .head, .contact { grid-template-columns: minmax(0,1fr); row-gap: var(--s4); align-items: start; }
+  .contact__mail { font-size: clamp(24px, 5.5vw, 44px); }
   .head__note { margin-bottom: 0; }
   .work { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--s5); }
   .section { padding-top: var(--s7); padding-bottom: var(--s7); }
