@@ -207,6 +207,8 @@ a { color: inherit; text-decoration: none; }
 .sheets img { width: 100%; height: auto; background: #fff; border: 1px solid var(--rule); }
 .sheets figcaption { display: flex; justify-content: space-between; gap: var(--s3); margin-top: var(--s2); font-family: var(--mono); font-size: 11px; line-height: 16px; letter-spacing: 0.12em; color: var(--soft); text-transform: uppercase; }
 .sheets--type { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.sheets--wide { grid-template-columns: minmax(0, 1fr); }
+.sheets--wide img { width: 100%; }
 .typecard { display: flex; align-items: center; justify-content: center; aspect-ratio: 4 / 3; background: var(--ink); color: var(--paper); font-family: var(--display); font-size: clamp(24px, 2.6vw, 40px); line-height: 0.94; text-transform: uppercase; text-align: center; padding: var(--s4); }
 
 .pager { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s4); border-top: 1px solid var(--rule); margin-top: var(--s8); padding-top: var(--s5); font-family: var(--mono); font-size: 12px; line-height: 18px; letter-spacing: 0.14em; text-transform: uppercase; }
